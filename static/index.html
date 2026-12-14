@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TaskFlow · Мои задачи</title>
+<link rel="stylesheet" href="/style.css">
+<header><div><b>✓</b> TaskFlow</div></header>
+<main>
+<section><h1>Мои задачи</h1><button id="add">＋ Новая задача</button></section>
+<form id="filters">
+<input type="search" name="q" placeholder="Поиск по названию" maxlength="100" aria-label="Поиск">
+<select name="category_id" aria-label="Категория"><option value="">Все категории</option></select>
+<select name="priority" aria-label="Приоритет"><option value="">Все приоритеты</option></select>
+<select name="status" aria-label="Статус"><option value="">Все статусы</option></select>
+<button type="reset" class="plain">Сбросить</button>
+</form>
+<p id="error" role="alert"></p>
+<div id="list"></div>
+</main>
+<dialog>
+<form id="card">
+<h2></h2>
+<label>Название<input name="title" required maxlength="100" pattern=".*\S.*" autofocus></label>
+<label>Категория<select name="category_id"></select></label>
+<label>Приоритет<select name="priority"></select></label>
+<label>Статус<select name="status"></select></label>
+<label>Срок выполнения<input type="date" name="due" max="9999-12-31"></label>
+<p role="alert"></p>
+<section><button type="button" class="plain" id="cancel">Отмена</button><button>Сохранить</button></section>
+</form>
+</dialog>
+<script src="/app.js"></script>
+</html>
