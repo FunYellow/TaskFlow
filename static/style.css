@@ -1,0 +1,47 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f5f7fb;color:#182849;font:16px system-ui,sans-serif}
+header,#list,#filters,dialog{background:white;border:1px solid #dfe5ef}
+header div,main{width:min(1120px,94%);margin:auto}
+header div{padding:19px 0;font-size:23px;font-weight:750;letter-spacing:-1px}
+b,button{background:#4845ce;color:white;border:none;border-radius:9px;padding:11px 17px;font-weight:600}
+b{padding:3px 9px;margin-right:6px}
+section,#filters,article,nav{display:flex;align-items:center;justify-content:space-between;gap:10px}
+main>section{margin:22px 0}
+h1{font-size:30px;margin:10px 0}
+button,select{cursor:pointer}
+button,input,select{font-size:15px;font-family:inherit}
+button:hover{filter:brightness(.92)}
+input,select{min-width:0;padding:10px;border:1px solid #d5ddec;border-radius:8px;background:white;color:inherit}
+#filters,#list,dialog{padding:16px;border-radius:15px}
+#filters input{flex:1}
+.plain,nav button{background:#f1f4fa;color:#444c85}
+#list{padding:0 21px}
+article{padding:21px 0;border-bottom:1px solid #e8ebf2}
+article:last-child{border:none}
+article div{flex:1;overflow-wrap:anywhere}
+small{display:block;color:#596784;margin-top:7px}
+span,article select{font-size:14px;font-weight:600;width:128px}
+article select{border:none;padding:8px 12px;border-radius:20px}
+[data-level="Высокий"]{color:#bb384d}
+[data-level="Средний"]{color:#975300}
+[data-level="Низкий"]{color:#476285}
+[data-state="План"]{background:#eef1fa;color:#505980}
+[data-state="В работе"]{background:#e8eeff;color:#334fc4}
+[data-state="Готово"]{background:#dff7ef;color:#09674b}
+nav{margin-left:18px}
+nav button{padding:8px;display:flex}
+nav button:last-child,[role=alert]{color:#ba3247}
+dialog{width:min(430px,96%);padding:26px;color:inherit}
+dialog::backdrop{background:#14224666}
+h2{margin:0 0 20px}
+label{display:block;font-size:14px;margin:13px 0}
+label>*{display:block;width:100%;margin-top:5px}
+@media(max-width:850px){
+#filters,article{flex-wrap:wrap}
+#filters>*{flex:1 1 42%!important}
+#filters input,article div{flex-basis:100%!important}
+h1{font-size:21px}
+span,article select{width:108px;font-size:13px;padding:6px}
+nav{margin:0;gap:4px}
+#list{padding:0 10px}
+}
