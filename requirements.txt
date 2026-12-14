@@ -1,0 +1,6 @@
+fastapi>=0.115,<0.129
+uvicorn>=0.30,<0.40
+aiosqlite>=0.20,<0.23
+pytest>=8,<9
+httpx==0.28.1
+pydantic>=2.10,<3
